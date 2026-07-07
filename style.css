@@ -1,0 +1,78 @@
+body{
+    margin: 0;
+    background-color: burlywood;
+}
+
+header{
+    background-color: crimson;
+    height: 100px;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav, footer{
+    background-color: black;
+    height: 30px;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    margin-left: 50px;
+}
+
+a:hover{
+    color: crimson;
+    text-decoration: underline;
+}
+
+#menu2{
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+
+div{
+    background-color: burlywood;
+  border: 1px solid black;
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+}
+
+h2{
+    color: crimson;
+    font-weight: bold;
+    font-style: italic;
+}
+
+nav{
+    text-align: center;
+    
+}
+
+h3{
+    
+     color: black;
+    font-weight: bold;
+    font-style: italic;
+}
+
+
+footer, header{
+    color: burlywood;
+}
+
+footer{
+    text-align: center;
+}
+
+#about{
+    text-align: center;
+}
+
+div:hover{
+    background-color: azure;
+}
